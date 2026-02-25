@@ -1,0 +1,25 @@
+Popular public KMS servers for activating Windows 11 include
+kms.digiboy.ir, kms.shuax.com, and kms.ddns.net, often used with Microsoft Activation Scripts (MAS). These servers require a specific Generic Volume License Key (GVLK) for your Windows 11 edition, 
+such as W269N-WFGWX-YVC9B-4J6C9-T83GX for Pro. 
+Public KMS Server Addresses (KMS Host):
+
+    kms.digiboy.ir
+    kms.shuax.com
+    kms.ddns.net
+    hq1.chinancce.com
+    franklv.ddns.net
+    kms.cnlic.com 
+
+How to Activate Windows 11 using CMD:
+
+    Open Command Prompt as Administrator.
+    Install the GVLK key: slmgr /ipk YOUR-KMS-KEY-HERE.
+    Set the KMS server: slmgr /skms kms.digiboy.ir (or any server above).
+    Activate: slmgr /ato.
+
+Common Windows 11 GVLK Keys:
+
+    Windows 11 Pro: W269N-WFGWX-YVC9B-4J6C9-T83GX
+    Windows 11 Pro N: MH37W-N47XK-V7XM9-C7227-GCQG9
+    Windows 11 Enterprise: NPPR9-FWDCX-D2C8J-H872K-2YT43
+    Windows 11 Education: NW6C2-QMPVW-D7KKK-3GKT6-VCFB2
